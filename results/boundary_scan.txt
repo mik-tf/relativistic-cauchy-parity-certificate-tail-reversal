@@ -1,0 +1,33 @@
+=== MT-425 Adversarial Boundary-Hypothesis Scan ===
+
+[Boundary 1] Heat-trace separation window in t:
+  t=1.00: lower(if e2<=o1)=0.60896369, Trotter_upper=0.6244501, gap=-0.01548642
+  t=1.20: lower(if e2<=o1)=0.43075144, Trotter_upper=0.42688501, gap=0.003866426
+  t=1.40: lower(if e2<=o1)=0.31236814, Trotter_upper=0.30693184, gap=0.005436303
+  t=1.50: lower(if e2<=o1)=0.26808718, Trotter_upper=0.26390701, gap=0.004180173
+  t=1.80: lower(if e2<=o1)=0.17377482, Trotter_upper=0.17469424, gap=-0.0009194269
+
+[Boundary 2] Odd-degree Taylor remainder parity check (deg 25, 27):
+  deg=25: Taylor lower sum = 0.312367869695 (> 0.312: True)
+  deg=27: Taylor lower sum = 0.312368126535 (> 0.312: True)
+
+[Boundary 3] Bump support radius R sweep (L=80, N=640, delta=0.20):
+  R= 1.5 [positive-lobe    ]: dRatio+=+2.436e-03, dRatio-=-3.062e-03, dGap+=+4.321e-03, dGap-=-5.249e-03
+  R= 2.5 [positive-lobe    ]: dRatio+=+5.939e-06, dRatio-=-4.933e-06, dGap+=+2.748e-04, dGap-=-3.118e-04
+  R= 4.0 [crossing         ]: dRatio+=-4.643e-05, dRatio-=+5.369e-05, dGap+=-1.277e-05, dGap-=+1.526e-05
+  R= 5.5 [far-tail-reversal]: dRatio+=-1.567e-05, dRatio-=+1.805e-05, dGap+=-7.127e-06, dGap-=+8.255e-06
+  R= 8.0 [far-tail-reversal]: dRatio+=-3.740e-06, dRatio-=+4.308e-06, dGap+=-1.908e-06, dGap-=+2.202e-06
+  R=12.0 [far-tail-reversal]: dRatio+=-7.946e-07, dRatio-=+9.187e-07, dGap+=-4.201e-07, dGap-=+4.861e-07
+
+[Boundary 4] Concavity parameter delta -> 1^- vs delta >= 1 (R=7.0) and smoothing eta boundary:
+  delta=0.05 (min slope +0.95>0): dRatio_conc=+1.703e-06 (>0), dGap_conc=+8.488e-07 (>0)
+  delta=0.50 (min slope +0.50>0): dRatio_conc=+2.058e-05 (>0), dGap_conc=+1.030e-05 (>0)
+  delta=0.90 (min slope +0.10>0): dRatio_conc=+4.793e-05 (>0), dGap_conc=+2.414e-05 (>0)
+  delta=0.99 (min slope +0.01>0): dRatio_conc=+5.775e-05 (>0), dGap_conc=+2.917e-05 (>0)
+  delta=1.00 (min slope +0.00<=0): loses strict increasing / confining slope bound
+  delta=1.10 (min slope -0.10<=0): loses strict increasing / confining slope bound
+  C^infty convex eta=1e-08 (R=7.0, delta=0.25): dRatio=-7.699e-06, dGap=-3.835e-06
+  C^infty convex eta=1e-06 (R=7.0, delta=0.25): dRatio=-7.074e-06, dGap=-4.002e-06
+  C^infty convex eta=1e-01 (R=7.0, delta=0.25): dRatio=+5.545e-02, dGap=-2.000e-02
+
+ALL BOUNDARY-SCAN CHECKS PASSED.

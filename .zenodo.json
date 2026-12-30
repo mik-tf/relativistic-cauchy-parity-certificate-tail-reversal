@@ -1,0 +1,31 @@
+{
+  "title": "Parity Ordering and Distant-Tail Reversal of Ratio and Gap Bounds for the 1D Relativistic Cauchy Operator",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/relativistic-cauchy-parity-certificate-tail-reversal",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We study the low-lying eigenvalues lambda_1 &lt; lambda_2 &lt; ... of the 1D relativistic Cauchy operator H_0 = |p| + |x| = sqrt(-d_x^2) + |x| on L^2(R) and its monotone perturbations. First, we certify unconditionally that the first excited state u_2 is strictly odd (o_1 &lt; e_2) by comparing a three-mode Hermite Fourier-self-dual Ritz and Jensen odd heat-trace lower bound at t = 7/5 (&gt; 0.312 under e_2 &lt;= o_1) against a two-slice Schatten-Holder Trotter convolution upper bound (&lt; 0.311 via a 1280-bin rational majorant). Second, lifting the odd sector unitarily to the 3D radial ground state |p| + r and applying Kaleta-Kulczycki tail asymptotics yields |u_1(r)| ~ r^-3 versus |u_2(r)| ~ r^-4, so |u_2(r)|^2/lambda_2 - |u_1(r)|^2/lambda_1 &lt; 0 and |u_2(r)|^2 - |u_1(r)|^2 &lt; 0 for all large r. Consequently, smooth distant-tail bump primitives G_+- (x) = |x| +- delta h(|x|) (and smooth convex regularizations) strictly reverse both the convex lower bound and the concave upper bound for both the eigenvalue ratio lambda_2/lambda_1 and the additive gap lambda_2 - lambda_1 at order O(delta R^-4).</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "relativistic Cauchy operator",
+    "fractional Laplacian",
+    "eigenvalue ratio",
+    "spectral gap",
+    "parity ordering",
+    "Trotter product formula"
+  ],
+  "language": "eng"
+}

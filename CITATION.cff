@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Parity Ordering and Distant-Tail Reversal of Ratio and Gap Bounds for the 1D Relativistic Cauchy Operator"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/relativistic-cauchy-parity-certificate-tail-reversal"
+license: CC-BY-4.0
+keywords:
+  - relativistic Cauchy operator
+  - fractional Laplacian
+  - eigenvalue ratio
+  - spectral gap
+  - parity ordering
+  - Trotter product formula
+---

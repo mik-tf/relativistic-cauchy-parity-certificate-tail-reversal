@@ -1,0 +1,18 @@
+compiler: ISO C99 (gcc -std=c99)
+flags: -std=c99 -Wall -Wextra -Werror -ffp-contract=off -mno-fma -fno-builtin
+FMA=0 (O0=0, O2=0)
+-O0 == -O2 == UBSan (sha256=32984b9786531cf6a57fb67555b607ec205ac1585b492ba30949489ca05f20b2)
+--- nominal output ---
+=== Relativistic Cauchy |p|+|x| Zero-libm C99 Parity Certificate ===
+Ritz 2x2 & odd diagonal bounds: PASS (sqpi in [17724/10000, 17725/10000])
+Taylor deg-27 lower bound: 0.312368126533 (target > 0.312) -> PASS
+Trotter 1280-bin sum: 39629154722 (exact), upper bound <= 0.310147080028 (< 0.311) -> PASS
+CERTIFICATE PASS: 0.310147080028 < 0.311 < 0.312 < 0.312368126533 => o_1 < e_2.
+--- sabotage selftest ---
+Running paired sabotage self-tests (MT-424: 1 control + 4 sabotaged mutants):
+  [PASS] unsabotaged control accepted (exit=0)
+  [PASS] sabotaged mutant 1 rejected (invalid sqrt(pi) lower bound)
+  [PASS] sabotaged mutant 2 rejected (false lower threshold 0.313)
+  [PASS] sabotaged mutant 3 rejected (tampered 1280-bin sum)
+  [PASS] sabotaged mutant 4 rejected (false upper threshold 0.310)
+ALL 5 SELF-TEST CHECKS PASSED (1 control + 4 sabotaged mutants).

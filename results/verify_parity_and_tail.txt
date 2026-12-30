@@ -1,0 +1,53 @@
+=== [1] Exact Symbolic & 50-Digit Hermite Matrix Verification ===
+  <h_0|H_0|h_0>*sqrt(pi) = 2
+  <h_0|H_0|h_2>*sqrt(pi) = 0 (2*<|x|>=sqrt(2), cancelled by |p|)
+  <h_0|H_0|h_4>*sqrt(pi) = -sqrt(6)/6
+  <h_2|H_0|h_2>*sqrt(pi) = 5
+  <h_2|H_0|h_4>*sqrt(pi) = 0 (2*<|x|>=7*sqrt(3)/6, cancelled by |p|)
+  <h_4|H_0|h_4>*sqrt(pi) = 27/4
+  <h_1|H_0|h_1>*sqrt(pi) = 4
+  <h_1|H_0|h_3>*sqrt(pi) = 0 (2*<|x|>=2*sqrt(6)/3, cancelled by |p|)
+  <h_3|H_0|h_3>*sqrt(pi) = 6
+  <h_5|H_0|h_5>*sqrt(pi) = 15/2
+  Even 3x3 Ritz roots: e1 <= 1.10872715182 < 1.110, mid=2.82094791774, e3 <= 3.82793170422 < 3.830
+  Odd diagonals: ['2.256758334', '3.385137501', '4.231421877']
+
+=== [2] Exact Trace Certificate at t = 7/5 ===
+  Degree-27 Taylor millionths: [211400, 42434, 4691, 42434, 8735, 2672] (sum=0.312366)
+  Unrounded deg-27 Taylor lower bound (if e2 <= o1): 0.312368126535 (exact exp: 0.312368139025) > 0.312
+  High-precision numerical Trotter quadrature: 0.306931836454
+  1280-bin integer sum: 39629154722, total upper bound = 0.310147080027 < 0.311
+
+=== [3] Collocation Verification & Distant-Tail Reversal ===
+  Grid L=80.0, N=640: l1=1.09681482, l2=2.23240823, l3=2.76837978, ratio=2.03535564, gap=1.13559341
+    F0 crossing brackets x>0: [(0.75, 1.0), (4.0, 4.25)] (last interp~4.1307); D0 crossing brackets x>0: [(0.5, 0.75), (5.0, 5.25)] (last interp~5.2380)
+    F0(8)=-2.0676e-06, D0(8)=-1.8905e-06
+    F0(12)=-1.6912e-07, D0(12)=-1.7591e-07
+  Grid L=80.0, N=960: l1=1.10078650, l2=2.23230975, l3=2.77084176, ratio=2.02792254, gap=1.13152325
+    F0 crossing brackets x>0: [(0.833, 1.0), (4.0, 4.167)] (last interp~4.1093); D0 crossing brackets x>0: [(0.5, 0.667), (5.167, 5.333)] (last interp~5.2347)
+    F0(8)=-2.0694e-06, D0(8)=-1.9021e-06
+    F0(12)=-1.6917e-07, D0(12)=-1.7667e-07
+
+  Smooth C_c^infty bump perturbations G_pm = |x| +- delta * h(|x|) on (R+0.1, R+0.9) [L=80.0, N=640]:
+    R= 6.0, delta=0.05: dRatio_conv=-2.967e-06 (<0), dRatio_conc=+3.073e-06 (>0), dGap_conv=-1.410e-06 (<0), dGap_conc=+1.462e-06 (>0), lin_dRatio=-3.019e-06
+    R= 6.0, delta=0.25: dRatio_conv=-1.391e-05 (<0), dRatio_conc=+1.659e-05 (>0), dGap_conv=-6.596e-06 (<0), dGap_conc=+7.911e-06 (>0), lin_dRatio=-1.509e-05
+    R= 6.0, C^infty convex (eta=1e-08, delta=0.25): dRatio=-1.390e-05 (<0), dGap=-6.597e-06 (<0)
+    R= 9.0, delta=0.05: dRatio_conv=-6.240e-07 (<0), dRatio_conc=+6.464e-07 (>0), dGap_conv=-3.233e-07 (<0), dGap_conc=+3.350e-07 (>0), lin_dRatio=-6.349e-07
+    R= 9.0, delta=0.25: dRatio_conv=-2.922e-06 (<0), dRatio_conc=+3.493e-06 (>0), dGap_conv=-1.513e-06 (<0), dGap_conc=+1.812e-06 (>0), lin_dRatio=-3.175e-06
+    R= 9.0, C^infty convex (eta=1e-08, delta=0.25): dRatio=-2.916e-06 (<0), dGap=-1.515e-06 (<0)
+    R=12.0, delta=0.05: dRatio_conv=-2.090e-07 (<0), dRatio_conc=+2.166e-07 (>0), dGap_conv=-1.105e-07 (<0), dGap_conc=+1.146e-07 (>0), lin_dRatio=-2.127e-07
+    R=12.0, delta=0.25: dRatio_conv=-9.774e-07 (<0), dRatio_conc=+1.172e-06 (>0), dGap_conv=-5.168e-07 (<0), dGap_conc=+6.204e-07 (>0), lin_dRatio=-1.064e-06
+    R=12.0, C^infty convex (eta=1e-08, delta=0.25): dRatio=-9.711e-07 (<0), dGap=-5.185e-07 (<0)
+
+  Smooth C_c^infty bump perturbations G_pm = |x| +- delta * h(|x|) on (R+0.1, R+0.9) [L=80.0, N=960]:
+    R= 6.0, delta=0.05: dRatio_conv=-2.956e-06 (<0), dRatio_conc=+3.061e-06 (>0), dGap_conv=-1.416e-06 (<0), dGap_conc=+1.468e-06 (>0), lin_dRatio=-3.007e-06
+    R= 6.0, delta=0.25: dRatio_conv=-1.385e-05 (<0), dRatio_conc=+1.653e-05 (>0), dGap_conv=-6.625e-06 (<0), dGap_conc=+7.946e-06 (>0), lin_dRatio=-1.504e-05
+    R= 6.0, C^infty convex (eta=1e-08, delta=0.25): dRatio=-1.385e-05 (<0), dGap=-6.626e-06 (<0)
+    R= 9.0, delta=0.05: dRatio_conv=-6.212e-07 (<0), dRatio_conc=+6.436e-07 (>0), dGap_conv=-3.243e-07 (<0), dGap_conc=+3.361e-07 (>0), lin_dRatio=-6.322e-07
+    R= 9.0, delta=0.25: dRatio_conv=-2.909e-06 (<0), dRatio_conc=+3.478e-06 (>0), dGap_conv=-1.518e-06 (<0), dGap_conc=+1.817e-06 (>0), lin_dRatio=-3.161e-06
+    R= 9.0, C^infty convex (eta=1e-08, delta=0.25): dRatio=-2.902e-06 (<0), dGap=-1.519e-06 (<0)
+    R=12.0, delta=0.05: dRatio_conv=-2.080e-07 (<0), dRatio_conc=+2.156e-07 (>0), dGap_conv=-1.108e-07 (<0), dGap_conc=+1.149e-07 (>0), lin_dRatio=-2.117e-07
+    R=12.0, delta=0.25: dRatio_conv=-9.730e-07 (<0), dRatio_conc=+1.167e-06 (>0), dGap_conv=-5.182e-07 (<0), dGap_conc=+6.222e-07 (>0), lin_dRatio=-1.059e-06
+    R=12.0, C^infty convex (eta=1e-08, delta=0.25): dRatio=-9.657e-07 (<0), dGap=-5.193e-07 (<0)
+
+ALL VERIFICATION CHECKS PASSED.

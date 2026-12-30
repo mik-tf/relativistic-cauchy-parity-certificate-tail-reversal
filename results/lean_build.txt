@@ -1,0 +1,74 @@
+⚠ [18250/18260] Replayed CauchyTailReversal.ChallengeDefs
+warning: CauchyTailReversal/ChallengeDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18260] Ran CauchyTailReversal.ChallengeDefs:irArts
+warning: CauchyTailReversal/ChallengeDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18260] Replayed CauchyTailReversal.TailLift
+warning: CauchyTailReversal/TailLift.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18260] Ran CauchyTailReversal.TailLift:irArts
+warning: CauchyTailReversal/TailLift.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18256/18260] Built CauchyTailReversal.TraceCertificate (12s)
+✔ [18258/18260] Built CauchyTailReversal (5.7s)
+Build completed successfully (18260 jobs).
+'CauchyTailReversal.ritz_2x2_lower_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyTailReversal.ritz_2x2_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyTailReversal.ritz_2x2_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyTailReversal.odd_diagonal_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyTailReversal.trotterUpperSum_exact' depends on axioms: [propext]
+'CauchyTailReversal.trotterSum_range_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyTailReversal.trace_certificate_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyTailReversal.tail_pointwise_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyTailReversal.tail_negativity_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker CauchyTailReversal.ChallengeDefs
+leanchecker CauchyTailReversal.RitzSandwich
+leanchecker CauchyTailReversal.TraceCertificate
+leanchecker CauchyTailReversal.TailLift
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "09a11b0aba9a5495bf13ddd2254ea9be3f9b125fa55ec452f8c9a789e022b9db",
+  "lines": 70,
+  "theorems": [
+    "CauchyTailReversal.ritz_2x2_sandwich",
+    "CauchyTailReversal.odd_diagonal_bounds",
+    "CauchyTailReversal.trotterSum_range_exact",
+    "CauchyTailReversal.trace_certificate_gap",
+    "CauchyTailReversal.tail_pointwise_neg",
+    "CauchyTailReversal.tail_negativity_lift"
+  ],
+  "modules": [
+    "CauchyTailReversal"
+  ],
+  "axioms": {
+    "CauchyTailReversal.ritz_2x2_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CauchyTailReversal.odd_diagonal_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CauchyTailReversal.trotterSum_range_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CauchyTailReversal.trace_certificate_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CauchyTailReversal.tail_pointwise_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CauchyTailReversal.tail_negativity_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}
