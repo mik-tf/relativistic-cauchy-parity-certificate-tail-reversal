@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822978.svg)](https://doi.org/10.5281/zenodo.25822978)
+
+Archived at [doi:10.5281/zenodo.25822978](https://doi.org/10.5281/zenodo.25822978).
 
 This research paper certifies the parity of the first excited state of the one-dimensional relativistic Cauchy operator `H_0 = |p| + |x|` and proves that smooth distant-tail perturbations simultaneously reverse both convex and concave eigenvalue-ratio and spectral-gap comparisons.
 
@@ -38,7 +42,7 @@ The Lean 4 library (`lean/CauchyTailReversal/`) builds cleanly on Mathlib v4.36.
 
 ## Cite as
 
-Michaël Perreault, *Parity Ordering and Distant-Tail Reversal of Ratio and Gap Bounds for the 1D Relativistic Cauchy Operator*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Parity Ordering and Distant-Tail Reversal of Ratio and Gap Bounds for the 1D Relativistic Cauchy Operator*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

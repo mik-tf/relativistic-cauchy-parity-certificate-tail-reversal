@@ -2,7 +2,7 @@
 title: "Parity Ordering and Distant-Tail Reversal of Ratio and Gap Bounds for the 1D Relativistic Cauchy Operator"
 description: "We certify unconditionally that the first excited state of the 1D relativistic Cauchy operator |p|+|x| is odd (o_1 less than e_2), and prove that smooth distant-tail perturbations simultaneously reverse both convex and concave ratio and gap comparisons via 3D radial tail decay."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15 (primary); 47G30, 81Q10, 47A75 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822978](https://doi.org/10.5281/zenodo.25822978). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -386,7 +386,7 @@ We have certified unconditionally that the first excited state of the 1D relativ
 
 # Code and data {#sec.code}
 
-This repository holds the Lean 4 project (`lean/`), C99 and Python verification scripts (`code/`), archived verification logs (`results/`), figures (`figures/`), and companion introduction (`intro/`). Scripts use pure Python 3 (NumPy, SymPy, mpmath, Matplotlib) and standard GCC C99: `make check` runs Python and boundary-scan checks, `make c99` runs the zero-libm C99 certifier, `make figures` redraws both figures, `make pdf` builds the PDFs, and `make lean` builds the Lean 4 project (`elan`). The code and data are archived at https://github.com/mik-tf/relativistic-cauchy-parity-certificate-tail-reversal; the archived DOI is added in version 1.0.1.
+This repository holds the Lean 4 project (`lean/`), C99 and Python verification scripts (`code/`), archived verification logs (`results/`), figures (`figures/`), and companion introduction (`intro/`). Scripts use pure Python 3 (NumPy, SymPy, mpmath, Matplotlib) and standard GCC C99: `make check` runs Python and boundary-scan checks, `make c99` runs the zero-libm C99 certifier, `make figures` redraws both figures, `make pdf` builds the PDFs, and `make lean` builds the Lean 4 project (`elan`). The code and data are archived at https://github.com/mik-tf/relativistic-cauchy-parity-certificate-tail-reversal (DOI: 10.5281/zenodo.25822978).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

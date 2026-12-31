@@ -2,7 +2,7 @@
 title: "When far tails overturn local rules: parity and spectral reversals for the 1D relativistic Cauchy operator"
 description: "A plain-language guide to the paper: why the first excited state of the relativistic |p|+|x| operator is strictly odd, and how distant bumps reverse both convex and concave eigenvalue bounds."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "When far tails overturn local rules"
 
 **Keywords.** relativistic Cauchy operator; eigenvalue ratio; spectral gap; parity ordering; tail asymptotics.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822978](https://doi.org/10.5281/zenodo.25822978). This text is licensed under CC BY 4.0.*
 
 # From local vibrations to a nonlocal jump operator {#sec.nonlocal}
 
